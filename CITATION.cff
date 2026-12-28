@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this Elixir library in research, Phoenix apps, or engineering tools, please cite it using these metadata."
+type: software
+title: "InstaBids Home Project Calculators (Elixir)"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: MIT
+repository-code: "https://github.com/instabids/home_project_calculators_ex"
+url: "https://instabids.ai/us/calculators"
+authors:
+  - name: "InstaBids Labs, Inc."
+    website: "https://instabids.ai"
+keywords:
+  - elixir
+  - phoenix
+  - beam
+  - construction-calculator
+  - open-home-quote-standard
+  - geometry
+  - home-improvement
+abstract: "Zero-dependency Elixir library implementing 36 pure-math residential trade geometry, sizing, and material-quantity calculators with 13-language numeric parity plus OHQS v1.9.0 offline bilingual form, 5-module pack, and municipal city-overlay validators. Physical quantities only — zero invented dollar prices."

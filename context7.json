@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "InstaBids Home Project Calculators (Elixir)",
+  "description": "Zero-dependency Elixir library implementing 36 pure-math residential sizing calculators with 13-language parity plus OHQS v1.9.0 offline bilingual form, 5-module pack, and municipal city-overlay validators. Physical quantities only — zero invented dollar prices.",
+  "folders": ["lib", "test"],
+  "excludeFolders": [".git", "_build", "deps"],
+  "rules": [
+    "Keep zero runtime dependencies (Elixir standard library only).",
+    "Compile cleanly with mix compile --warnings-as-errors and pass mix test.",
+    "Never invent or estimate dollar prices; compute physical geometry, sizing, material quantities, and structured OHQS v1.9.0 scope validation only."
+  ]
+}
